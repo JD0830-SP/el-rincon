@@ -1,0 +1,63 @@
+*{
+            margin: 0; padding: 0; box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+        }
+
+        .seleccion-container {
+            background: rgba(0,0,0,0.3);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.5);
+            text-align: center;
+            color: #fff;
+        }
+
+        .seleccion-container h2 {
+            margin-bottom: 25px;
+            font-size: 28px;
+        }
+
+        .tarjetas {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .tarjeta {
+            background: rgba(255,255,255,0.1);
+            padding: 30px 20px;
+            border-radius: 15px;
+            width: 150px;
+            cursor: pointer;
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .tarjeta:hover {
+            background: rgba(255,255,255,0.2);
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 0 15px rgba(255,255,255,0.4);
+        }
+
+        .tarjeta i {
+            font-size: 50px;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .tarjeta span {
+            font-size: 18px;
+            font-weight: bold;
+        }

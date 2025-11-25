@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat';
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+#Inicio{
+    background: linear-gradient(rgba(252, 9, 252, 0.755), rgba(131, 9, 230, 0.382));
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+}
+
+#Inicio .contenido header{
+    background-color: rgba(0,0,0,.7);
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#Inicio .contenido header .contenido-header{
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+#Inicio .contenido header .contenido-header h1{
+    color: darkviolet;
+    text-align: left;
+}
+
+
+#Inicio .contenido header .contenido-header nav ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+#Inicio .contenido header .contenido-header nav ul li{
+    display: flex;
+    align-items: center;
+}
+
+#Inicio .contenido header .contenido-header nav ul li a{
+    text-decoration: none;
+    display: block;
+    color: #fff;
+    margin: 0 40px;
+    font-weight: 400;
+    transition: .5s;
+    text-align: center;
+}
+#Inicio .contenido header .contenido-header nav ul li a{
+    color: #fff;
+}
+
+
+#Inicio .contenido header .contenido-header nav ul li a:hover{
+    color: #b950ff;
+}
+
+#Inicio .contenido header .contenido-header nav ul li a.seleccionado{
+    color: #b950ff;
+}
+
+#Inicio .contenido .presentacion{
+    max-width: 1100px;
+    height: 100vh;
+    margin: auto;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#Inicio .contenido .presentacion .bienvenidos{
+    font-size: 30px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+#Inicio .contenido .presentacion h2{
+    font-size: 55px;
+    margin-bottom: 25px;
+    text-align: center;
+    color: #fff;
+}
+
+#Inicio .contenido .presentacion h2 span{
+    font-size: 50px;
+    color: #fff;
+}
+
+#Inicio .contenido .presentacion .descripcion{
+    max-width: 700px;
+    margin: 25px auto;
+    font-size: 18px;
+    text-align: center;
+    color: #fff;
+}
+
+.icono-nav{
+    color: #fff;
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.iconos a i{
+    font-size: 25px;
+    color: #fc1ec8;
+    transition: transform .3s;
+}
+
+.iconos a i:hover{
+    color: #b950ff;
+    transform: scale(1.2);
+}
+
+@media screen and (max-width: 800px){
+
+    .icono-nav{
+        display: block;
+        position: absolute;
+        right: 20px;
+        top: 10px;
+    }
+
+    nav{
+        display: none;
+    }
+
+    nav.responsive{
+        display: block;
+        background-color: rgba(0,0,0,.8);
+        width: 100%;
+        position: absolute;
+        top: 55px;
+        right: 0;
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    nav.responsive ul{
+        display: block;
+    }
+
+    nav.responsive ul li{
+        margin: 10px 0;
+    }
+
+    #Inicio .contenido .presentacion h2{
+        font-size: 40px;
+    }
+}
